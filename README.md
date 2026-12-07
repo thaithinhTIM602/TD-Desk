@@ -2,7 +2,7 @@
 
 A fully offline, local-first AI study desk for Apple silicon Macs. No cloud, no API keys, no subscription: the language model, embeddings, speech transcription, and document retrieval all run on the machine.
 
-Built by Thai Thinh (Tim) Dang, an NYU economics undergraduate, as a personal study system for economics, politics, and business coursework. Developed with AI assistance (Astra Max 6.2) and iterated daily through real coursework use.
+Built by Thai Thinh (Tim) Dang, an NYU economics undergraduate, as a personal study system for economics, politics, and business coursework. Developed with AI assistance (Astra Model) and iterated daily through real coursework use.
 
 ## What it does
 
