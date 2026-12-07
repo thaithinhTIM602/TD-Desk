@@ -1,0 +1,152 @@
+[
+  {
+    "topic": "Opportunity cost",
+    "question": "A worker can make 12 beds or bake 4 cakes in one hour. What is the opportunity cost of one cake in beds?",
+    "answer": 3
+  },
+  {
+    "topic": "Equilibrium price",
+    "question": "Qd = 100 - 2P and Qs = 20 + 2P. What is the equilibrium price?",
+    "answer": 20
+  },
+  {
+    "topic": "Shortage",
+    "question": "At a price ceiling, buyers demand 85 units and sellers offer 60. What is the shortage in units?",
+    "answer": 25
+  },
+  {
+    "topic": "Surplus",
+    "question": "At a price floor, quantity supplied is 140 and quantity demanded is 95. What is the surplus in units?",
+    "answer": 45
+  },
+  {
+    "topic": "Elasticity",
+    "question": "Quantity demanded falls 12 percent when price rises 4 percent. Using these stated percentage changes, what is the absolute price elasticity?",
+    "answer": 3
+  },
+  {
+    "topic": "Cross elasticity",
+    "question": "Demand for tea rises 6 percent as the price of coffee rises 3 percent. Using these stated changes, what is the cross-price elasticity?",
+    "answer": 2
+  },
+  {
+    "topic": "Income elasticity",
+    "question": "Income rises 10 percent and demand falls 5 percent. What is income elasticity using these stated changes?",
+    "answer": -0.5
+  },
+  {
+    "topic": "Consumer surplus",
+    "question": "A buyer values one room night at 180 dollars and pays 140. What is consumer surplus in dollars?",
+    "answer": 40
+  },
+  {
+    "topic": "Producer surplus",
+    "question": "A seller receives 90 dollars for one unit with marginal cost of 55 dollars. What is producer surplus on this unit?",
+    "answer": 35
+  },
+  {
+    "topic": "Tax wedge",
+    "question": "A buyer pays 55 dollars and a seller receives 47 after a unit tax. How many dollars is the tax?",
+    "answer": 8
+  },
+  {
+    "topic": "Deadweight loss",
+    "question": "A unit tax of 6 dollars reduces trade by 10 units. Assuming linear supply and demand and no externalities, what is the deadweight loss?",
+    "answer": 30
+  },
+  {
+    "topic": "Marginal cost",
+    "question": "Total cost goes from 240 to 270 as output increases from 20 to 22. What is the average incremental cost per extra unit?",
+    "answer": 15
+  },
+  {
+    "topic": "Average fixed cost",
+    "question": "Fixed cost is 1200 and output is 80. What is average fixed cost?",
+    "answer": 15
+  },
+  {
+    "topic": "Break-even",
+    "question": "Fixed cost is 900 dollars. Price is 25 and variable cost is 10 per unit. How many units break even?",
+    "answer": 60
+  },
+  {
+    "topic": "Economic profit",
+    "question": "Revenue is 1200, explicit costs are 820 and implicit costs are 150. What is economic profit?",
+    "answer": 230
+  },
+  {
+    "topic": "Total revenue",
+    "question": "A museum sells 75 tickets at 12 dollars each. What is total revenue?",
+    "answer": 900
+  },
+  {
+    "topic": "GDP",
+    "question": "Consumption is 400, investment 90, government purchases 100, exports 60 and imports 80. What is expenditure GDP?",
+    "answer": 570
+  },
+  {
+    "topic": "GDP deflator",
+    "question": "Nominal GDP is 240 and real GDP is 200 in base-year prices. What is the GDP deflator with base 100?",
+    "answer": 120
+  },
+  {
+    "topic": "Real growth",
+    "question": "Real output increases from 200 to 214. What is the percentage growth rate?",
+    "answer": 7
+  },
+  {
+    "topic": "Inflation",
+    "question": "CPI increases from 125 to 130. What is the inflation rate in percent?",
+    "answer": 4
+  },
+  {
+    "topic": "Unemployment",
+    "question": "Employment is 920 and unemployment is 80. What is the unemployment rate in percent?",
+    "answer": 8
+  },
+  {
+    "topic": "Participation",
+    "question": "The labor force is 600 and the working-age population is 800. What is participation as a percentage?",
+    "answer": 75
+  },
+  {
+    "topic": "Multiplier",
+    "question": "In a simple closed economy with fixed prices, no taxes or imports, MPC is 0.75. What is the spending multiplier?",
+    "answer": 4
+  },
+  {
+    "topic": "Saving",
+    "question": "Disposable income is 1600 and consumption is 1350. How much is personal saving?",
+    "answer": 250
+  },
+  {
+    "topic": "Net exports",
+    "question": "Exports are 150 and imports are 185. Calculate net exports.",
+    "answer": -35
+  },
+  {
+    "topic": "Exchange rate",
+    "question": "At 0.90 Swiss francs per US dollar, how many Swiss francs buy 250 US dollars?",
+    "answer": 225
+  },
+  {
+    "topic": "Real interest",
+    "question": "Using the Fisher approximation, the nominal rate is 6 percent and expected inflation 2.5 percent. What is the real rate in percent?",
+    "answer": 3.5
+  },
+  {
+    "topic": "Tourism value added",
+    "question": "A hotel earns 1000 from room sales and buys 350 of intermediate inputs. What is its gross value added?",
+    "answer": 650
+  },
+  {
+    "topic": "RevPAR",
+    "question": "A hotel has 200 available room nights and earns 24000 dollars of room revenue. What is RevPAR in dollars?",
+    "answer": 120
+  },
+  {
+    "topic": "Rate index",
+    "question": "A hotel ADR is 180 and the competitive set ADR is 150. What is the ADR index with parity at 100?",
+    "answer": 120
+  }
+]

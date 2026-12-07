@@ -1,0 +1,59 @@
+[
+  {
+    "name": "TD-Desk-9B-Q4_K_M.gguf",
+    "size": 5680522464,
+    "sha256": "441dca76cc282325b8696e895095736857dacce1381408a34e12f2e93b030af6",
+    "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf",
+    "group": "core",
+    "sourceSha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+  },
+  {
+    "name": "mmproj-F16.gguf",
+    "size": 918166080,
+    "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+    "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-F16.gguf",
+    "group": "core"
+  },
+  {
+    "name": "bge-m3-q8_0.gguf",
+    "size": 634553760,
+    "sha256": "aa473d51f451a22f0fcf39ba3330c14bed38a385712b1113440f69df4047a173",
+    "url": "https://huggingface.co/ggml-org/bge-m3-Q8_0-GGUF/resolve/9eba04c5d75ba5a1595e45de734d36bef4e5cb98/bge-m3-q8_0.gguf",
+    "group": "core"
+  },
+  {
+    "name": "bge-reranker-base-q8_0.gguf",
+    "size": 303770720,
+    "sha256": "4bf3f9269c55954a5ad4d9e0e7fb05b448cb1053818170f497242ff760fd46bb",
+    "url": "https://huggingface.co/xinming0111/bge-reranker-base-Q8_0-GGUF/resolve/887e593c938598a3ba4aabc14c1a98118776e976/bge-reranker-base-q8_0.gguf",
+    "group": "core"
+  },
+  {
+    "name": "ggml-small.bin",
+    "size": 487601967,
+    "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-small.bin",
+    "group": "speech"
+  },
+  {
+    "name": "flux-2-klein-4b-Q4_0.gguf",
+    "size": 2460378560,
+    "sha256": "d1023499ef3f2f82ff7c50e6778495195c1b6cc34835741778868428111f9ff4",
+    "url": "https://huggingface.co/leejet/FLUX.2-klein-4B-GGUF/resolve/3b1f5a9dc3abb32238b053aeb3d823c30afdacbd/flux-2-klein-4b-Q4_0.gguf",
+    "group": "image"
+  },
+  {
+    "name": "Qwen3-4B-Q4_K_M.gguf",
+    "size": 2497281312,
+    "sha256": "f6f851777709861056efcdad3af01da38b31223a3ba26e61a4f8bf3a2195813a",
+    "url": "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/22c9fc8a8c7700b76a1789366280a6a5a1ad1120/Qwen3-4B-Q4_K_M.gguf",
+    "group": "image"
+  },
+  {
+    "name": "full_encoder_small_decoder.safetensors",
+    "size": 249519092,
+    "sha256": "ea4273f02d1fafbf8e1d1c2cf6018ed8748652eb0bf34f2dd91171f16f15ab62",
+    "url": "https://huggingface.co/black-forest-labs/FLUX.2-small-decoder/resolve/a3efc24f613ef42d9428af62fdbd6f5fd8856c4a/full_encoder_small_decoder.safetensors",
+    "group": "image"
+  }
+]
