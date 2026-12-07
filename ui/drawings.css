@@ -1,0 +1,50 @@
+.project-folders{margin:0 0 12px;min-height:0;flex:0 1 auto}
+.project-bar{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:0 6px 0 10px}
+.project-bar h2{font:600 12px/1.4 var(--sans);margin:0;color:#b3b1b5}
+.project-bar .icon-button{width:29px;height:26px;font-size:21px}
+#project-list{display:grid;gap:1px;max-height:min(27vh,230px);overflow-y:auto;scrollbar-width:thin}
+.project-choice{display:flex;align-items:center;gap:11px;width:100%;min-width:0;min-height:34px;padding:5px 11px;border:0;border-radius:7px;background:transparent;text-align:left;color:#cfced1;font:14px/1.35 var(--sans)}
+.project-choice span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.project-choice[aria-pressed=true]{background:#293232;color:#d4eae5}
+.project-choice:hover{background:#2a2c32}.folder-icon,.stack-icon{width:16px;height:12px;position:relative;border:1.3px solid currentColor;border-radius:2.5px;flex:none;color:#a8bdb7;margin-top:3px}
+.folder-icon:before{content:"";position:absolute;left:0;top:-4px;width:7px;height:3px;border:1.3px solid currentColor;border-bottom:0;border-radius:2px 2px 0 0}
+.stack-icon:before{content:"";position:absolute;top:-4px;left:2px;right:-3px;height:7px;border-top:1.3px solid;border-right:1.3px solid;border-radius:1px}
+.chat-group-heading{min-height:24px;margin-bottom:4px}.chat-group-heading .history-heading{padding:0;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.project-tools{position:relative;flex:none}.project-tools summary{list-style:none;cursor:pointer;color:#c5ccca;padding:2px 7px;font:18px/1 var(--sans)}
+.project-tools summary::-webkit-details-marker{display:none}.project-tools[hidden]{display:none}.project-tools>div{position:absolute;z-index:6;top:100%;right:0;width:145px;border:1px solid #45464e;background:#25262d;border-radius:9px;padding:4px;box-shadow:0 6px 18px #0005}
+.project-tools button{display:block;width:100%;background:transparent;border:0;color:#dad9db;font:13px var(--sans);padding:8px;text-align:left}.project-tools button:hover{background:#36383d}
+#project-status,#project-error{font-size:13px;color:#e4b19b}#project-status:empty,#project-error:empty,#project-detail:empty{display:none}
+#project-dialog label{display:grid;gap:7px;color:#d7d5d4;font-size:13px;margin:16px 0}
+#project-dialog input,#project-dialog select{width:100%;padding:10px;border-radius:8px;border:1px solid #60666a;background:#181a20;color:#f2f2ef;font:15px var(--sans)}
+#project-dialog label[hidden],.project-tools button[hidden],#drawing-style[hidden]{display:none!important}
+.drawing-figure{max-width:740px}.drawing-figure>svg{display:block;width:100%;height:auto;border-radius:10px;margin:14px 0 6px}
+.drawing-figure .plot-legend{display:flex;gap:8px 20px;flex-wrap:wrap;margin:10px 0 8px;padding:0;list-style:none}
+.plot-legend li{display:flex;align-items:center;gap:6px;font-size:13px}.plot-legend i{width:19px;border-top:3px solid}
+.drawing-panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:12px;margin:16px 0 8px}
+.drawing-panels>div{min-width:0}.drawing-panels svg{display:block;width:100%;max-height:245px;background:#faf7ee;border-radius:9px}
+.drawing-panels p{font-size:14px!important;line-height:1.4!important;margin:7px 1px!important}
+.drawing-panels>.group-scene{grid-column:1/-1}
+.drawing-panels .group-scene svg{max-height:none;height:auto}
+.drawing-save{border:1px solid #596b69;color:#d0e9e2;border-radius:7px;background:transparent;padding:6px 11px;font:13px var(--sans)}
+#drawing-style{max-width:135px}
+@media(max-width:520px){.drawing-panels{grid-template-columns:1fr}.drawing-figure{padding:12px!important}.drawing-panels svg{max-height:195px}.toolbar{row-gap:5px}}
+@media(max-height:580px){#project-list{max-height:18vh}.project-folders,.history-search{margin-bottom:5px}.rail-brand{margin-bottom:4px}}
+
+.dialogue-panels{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.dialogue-panels svg{display:block;width:100%;height:auto}.dialogue-panels>div{align-self:start}
+.head-end{display:flex;gap:8px;align-items:center}.head-end .system{margin-left:6px}
+.chat-header-button,.new-folder,.share-actions button,.update-pair button{background:#252a30;color:#eef0ed;border:1px solid #515758;border-radius:8px;padding:7px 11px;font:500 13px var(--sans);cursor:pointer}
+.chat-header-button:disabled{opacity:.45;cursor:default}.chat-header-button:not(:disabled):hover,.new-folder:hover{background:#334344;border-color:#73969a}
+#share-current{background:#d5e8e5;color:#172724;border-color:transparent}.new-folder{padding:4px 7px;border-color:transparent;background:transparent;color:#b9d2d1;white-space:nowrap}
+#archived-projects{margin:7px 0}#archived-projects[hidden]{display:none}#archived-projects>summary{font-size:13px;color:#b9b9bc;cursor:pointer}
+#archive-list{display:grid;gap:2px}.release-number{margin-left:auto;font:12px var(--sans);color:#a9b5b7;white-space:nowrap}.settings-icon{width:15px}
+#share-dialog,#settings-dialog{max-width:min(440px,94vw);color:#eeeae1;background:#222329;border:1px solid #53545e;border-radius:14px;padding:23px;font:15px/1.45 var(--sans)}
+#share-dialog p,#settings-dialog p{color:#c8c5c4}.share-actions{display:flex;gap:9px;flex-wrap:wrap}.share-actions .confirm-normal{background:#cbe6e2;color:#182628}
+#share-text,.update-pair input{width:100%;margin:6px 0;padding:8px;border-radius:6px;background:#17191e;border:1px solid #4e5559;color:#f5f1e9}
+.pref{display:flex;gap:8px;align-items:flex-start;margin:12px 0}.update-pair{margin-top:16px}.update-pair summary{cursor:pointer}
+dialog::backdrop{background:#06080bab}.head-end .chat-header-button{white-space:nowrap}#thread-title{min-width:0}
+@media(max-width:1100px){.head-end .system{display:none}.header-start{min-width:0}.topbar{gap:8px}}
+@media(max-width:760px){.head-end{gap:4px}.chat-header-button{padding:5px 7px;font-size:12px}.topbar .header-start{flex:1}.topbar .top-nav{position:static;transform:none}.header-start #thread-title{display:none}}
+@media(max-width:520px){.dialogue-panels{grid-template-columns:1fr!important}#move-current{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#move-current:focus-visible{position:static;clip-path:none;width:auto;height:auto}}
+
+.project-choice.drop-project{outline:2px solid #98c8c2;outline-offset:-2px;background:#2c4140}

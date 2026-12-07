@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="stylesheet" href="/vendor/katex/katex.min.css">
+  <script defer src="/vendor/katex/katex.min.js"></script>
+  <script defer src="/vendor/katex/contrib/auto-render.min.js"></script>
+  <script defer src="/vendor/ocr/tesseract.min.js"></script><title>TD Desk 6.8.5</title>
+  <link rel="icon" href="/sky/mark.png">
+  <link rel="stylesheet" href="/desk.css">
+<link rel="stylesheet" href="/orbital.css"><link rel="stylesheet" href="/book.css"><link rel="stylesheet" href="/drawings.css"><script type="module" src="/book-ui.js"></script><link rel="stylesheet" href="/study52.css"><link rel="stylesheet" href="/learning53.css"><link rel="stylesheet" href="/style6.css"><link rel="stylesheet" href="/composer-skills.css"></head>
+<body class="desk-home book-home" data-book-view="chat">
+  <aside id="history-rail" aria-label="Chat sidebar">
+    <div class="rail-brand"><a class="brand" id="home" href="/"><span class="orbit-mark" aria-hidden="true"></span><span class="brand-type">TD <i>Desk</i></span></a><button type="button" class="icon-button" id="rail-close" aria-label="Close sidebar" title="Close sidebar"><span class="panel-icon" aria-hidden="true"></span></button></div>
+    <label class="history-search"><span class="search-icon" aria-hidden="true"></span><span class="sr-only">Search chats</span><input type="search" id="chat-search" placeholder="Search chats" maxlength="200" autocomplete="off"></label>
+    <div class="main-chat-row"><button type="button" id="main-chat" class="rail-link" disabled><span class="main-bubble" aria-hidden="true"></span>Main chat <small id="main-busy"></small></button><button id="clear-main" class="chat-options" type="button" title="Delete Main chat history" aria-label="Delete Main chat history" hidden><span class="bin-icon" aria-hidden="true"></span></button></div>
+    <div class="rail-sections">
+    <div class="project-bar chat-group-heading"><div class="history-heading" id="history-heading">Side chats</div><details class="project-tools" id="project-tools" hidden><summary aria-label="Project options" title="Project options">⋯</summary><div><button id="edit-project" type="button">Rename project</button><button id="archive-project" type="button">Archive project</button><button id="remove-project" type="button">Remove project</button></div></details><button id="new" disabled class="new-side" type="button" aria-label="New side chat" title="New side chat" disabled>+</button></div>
+    <nav id="chat-list" aria-labelledby="history-heading"></nav>
+    <p id="history-empty" class="rail-empty" role="status"></p>
+    <section class="project-folders" aria-label="Projects">
+      <div class="project-bar"><h2>Projects</h2><button id="create-project" class="new-folder" type="button" title="New project" aria-label="New project">+ New project</button></div>
+      <nav id="project-list" aria-label="Filter chats by project"></nav><details id="archived-projects" hidden><summary>Archived projects</summary><nav id="archive-list" aria-label="Archived projects"></nav></details>
+      <span id="project-status" role="status"></span>
+    </section>
+    </div>
+    <div class="rail-footer">
+      <button class="rail-link" type="button" id="open-trash"><span class="bin-icon" aria-hidden="true"></span>Recently deleted</button>
+      <button class="rail-link" type="button" id="open-settings"><span class="settings-icon" aria-hidden="true">⚙</span>Settings <small class="release-number">TD Desk 6.8.5</small></button>
+    </div>
+  </aside>
+  <button type="button" id="rail-scrim" aria-label="Close chat sidebar" tabindex="-1" hidden></button>
+  <header class="topbar">
+    <div class="header-start"><button class="icon-button" id="rail-toggle" type="button" aria-label="Open sidebar" title="Open sidebar" aria-controls="history-rail"><span class="panel-icon" aria-hidden="true"></span></button><span id="thread-title">Main chat</span></div>
+    <nav class="top-nav" aria-label="Workspaces"><button type="button" class="top-link active" data-book-tab="chat" aria-pressed="true">Chat</button><button type="button" class="top-link" data-book-tab="notes" aria-pressed="false">Source notes</button></nav>
+    <div class="head-end"><button type="button" class="chat-header-button" id="study-tools6">Study tools</button><button class="chat-header-button" id="move-current" type="button" disabled>Move to project</button><button class="chat-header-button" id="share-current" type="button" disabled>Share</button><div class="system"><span class="dot"></span><span id="connection">Connecting locally</span></div></div>
+  </header>
+  <main>
+    <section class="workspace" aria-label="Chat">
+      <div id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="home-mast" id="chat-mast"><div class="home-copy"><h1>What’s on<br><em>your mind?</em></h1></div><div class="sky-view" data-sky="sun" data-budget="compact" data-mode-orbit><canvas class="orbit-canvas" aria-hidden="true"></canvas><div class="sky-controls" role="group" aria-label="Orbital scene controls"><div class="body-choices" role="group" aria-label="Focus on a celestial body"><button type="button" data-body="sun" aria-pressed="true" title="Sun · Auto select" aria-label="Sun, Auto select">Sun</button><button type="button" data-body="earth" aria-pressed="false" title="Earth · Study &amp; writing" aria-label="Earth, Study and writing">Earth</button><button type="button" data-body="moon" aria-pressed="false" title="Moon · Visual" aria-label="Moon, Visual">Moon</button></div><button type="button" class="motion-button" aria-label="Pause orbital motion" title="Pause orbital motion"><span class="motion-icon" aria-hidden="true"></span></button></div></div></div>
+        </div>
+        <div id="turns" aria-label="Messages"></div>
+      </div>
+      <div id="compose-dock"><div id="compact-sky-slot"></div><form id="composer"><div id="study-target" hidden><div class="target-copy"><strong id="target-label"></strong><span id="target-excerpt"></span></div><button type="button" id="target-explain">Explain</button><button type="button" id="target-clear" aria-label="Clear selection">×</button></div>
+        <div id="attached" hidden><img id="preview" alt="Attached screenshot"><span id="image-name"></span><button type="button" id="remove-image">Remove</button></div>
+        <div class="skill-menu-anchor"><div id="skill-options" role="listbox" aria-label="Learning shortcuts" hidden></div></div>
+        <label class="sr-only" for="prompt">Your message</label>
+        <textarea id="prompt" disabled aria-autocomplete="list" aria-controls="skill-options" aria-haspopup="listbox" rows="2" placeholder="Ask a question…" autocomplete="off"></textarea>
+        <div class="toolbar">
+          <button type="button" id="choose-skill" aria-label="Choose a learning shortcut" title="Learning shortcuts (@)" aria-expanded="false" aria-haspopup="listbox" aria-controls="skill-options">@</button>
+          <label class="image-label" for="image">Attach image</label><input id="image" type="file" accept="image/png,image/jpeg,image/webp">
+          <label class="sr-only" for="engine">Answer mode</label>
+          <select id="engine" title="Answer mode"><option value="auto">Sun · Auto select</option><option value="study">Earth · Study &amp; writing</option><option value="visual">Moon · Visual</option></select>
+          <label class="sr-only" for="drawing-style">Drawing style</label><select id="drawing-style" title="Drawing style" hidden><option value="auto">Drawing: Auto</option><option value="illustration">Local image</option><option value="graph">Graph</option><option value="stick">Stick figures</option><option value="animals">Animal illustration</option><option value="scene">Everyday scene</option><option value="diagram">Concept diagram</option></select>
+          <label class="sr-only" for="weights">Local model</label><select id="weights" title="Local model" hidden><option value="default">Qwen3.5 9B</option></select>
+          <button type="button" class="link6" id="queue6" hidden>Queue follow-up</button><button type="button" class="link6" id="unqueue6" hidden>Edit queued question</button><button type="button" class="link6" id="send-queued6" hidden>Send queued question</button><button type="button" class="link6" id="pref-nudge6" hidden>Remember correction</button><button type="button" id="stop" class="primary" hidden>Stop</button>
+          <button id="send" disabled class="primary" type="submit">Send <span aria-hidden="true">↑</span></button>
+        </div>
+      </form>
+      <div class="save-line"><span id="save-state" role="status">Opening saved chats…</span><button id="retry-save" type="button" hidden>Retry save</button></div>
+      <p id="gpu-warning" role="alert" hidden></p><div id="status" role="status" aria-live="polite"></div></div>
+    </section>
+    <section id="book-notes" hidden aria-labelledby="book-notes-title">
+      <div class="work-mast"><div class="mast-copy"><h1 id="book-notes-title">Source <em>notes</em></h1>
+      <p>Add a reading, then ask a question and follow its citation back to the page. Your files stay with this project on this Mac.</p></div><div id="book-sky-slot"></div></div>
+      <div class="book-notes-grid"><aside id="notebook" aria-label="Source notes"><div id="notebook-content">
+      <h2><span id="files-heading">My files</span></h2>
+      <button type="button" class="link6" id="reading-tools6">Reading tools</button><p id="notes-hint">Add a document, spreadsheet, or note to ask questions about it.</p>
+      <label class="file-label" for="notes">Add notes <span aria-hidden="true">+</span></label>
+      <input id="notes" type="file" accept=".pdf,.docx,.doc,.xlsx,.xls,.xlsm,.ods,.csv,.tsv,.pptx,.png,.jpg,.jpeg,.webp,.txt,.md" multiple>
+      <ul id="files"></ul>
+      <label id="focus-row" hidden>Search within<select id="source-focus"></select></label>
+      <label class="switch" hidden id="search-row"><input type="checkbox" id="search" checked> Answer from my notes</label>
+      <label class="switch"><input type="checkbox" id="reading-search" checked> Use relevant saved public sources</label>
+      <p id="import-progress53" class="import-line" role="status"></p><button id="cancel-import53" type="button" hidden>Cancel import</button><p id="notes-status" role="status"></p>
+    </div></aside><section class="note-action">
+        <h2>Ask about these files</h2><p id="book-note-count" role="status">Add a source to start a conversation about it.</p>
+        <button type="button" class="primary" id="book-use" disabled>Ask in chat</button>
+      </section></div>
+    </section>
+  </main>
+  <div id="history-menu" role="menu" aria-label="Chat options" hidden>
+    <button role="menuitem" type="button" data-action="rename">Rename</button>
+    <button role="menuitem" type="button" data-action="move">Move to project…</button>
+    <button role="menuitem" type="button" data-action="share">Share chat…</button>
+    <button role="menuitem" type="button" data-action="delete" class="danger-text">Delete</button>
+  </div>
+  <dialog id="project-dialog" aria-labelledby="project-dialog-title">
+    <form id="project-form"><h2 id="project-dialog-title"></h2><p id="project-detail"></p>
+      <label id="project-destination-label" hidden>Project<select id="project-destination"></select></label>
+      <label id="project-name-label">Project name<input id="project-input" maxlength="80" autocomplete="off"></label>
+      <p id="project-error" role="alert"></p><div class="dialog-actions"><button id="project-cancel" type="button">Cancel</button><button type="submit" id="project-submit"></button></div>
+    </form>
+  </dialog>
+  <dialog id="trash-dialog" aria-labelledby="trash-title">
+    <div class="dialog-top"><h2 id="trash-title">Recently deleted</h2><button type="button" id="trash-close" class="icon-button" aria-label="Close recently deleted">×</button></div>
+    <p class="dialog-intro">Chats can be restored for 10 days after deletion.</p>
+    <div id="trash-list"></div><p id="trash-status" role="status"></p>
+  </dialog>
+  <dialog id="share-dialog" aria-labelledby="share-heading"><div class="dialog-top"><h2 id="share-heading">Share chat</h2><button class="icon-button" type="button" id="close-share" aria-label="Close">×</button></div>
+  <strong id="share-title"></strong><p>Choose the replies and drawings to share. Selected messages include the words you and TD Desk wrote. You can also include the original source excerpts.</p>
+  <div id="share-options53"></div><div class="share-actions"><button type="button" class="confirm-normal" id="download-share">Download HTML</button><button type="button" id="copy-share">Copy text</button><button type="button" id="native-share" hidden>Share file…</button></div>
+  <details id="share-preview"><summary>Preview shared text</summary><pre id="share-preview-text"></pre></details>
+  <textarea id="share-text" hidden readonly aria-label="Chat text"></textarea><p role="status" id="share-status"></p></dialog>
+  <dialog id="settings-dialog" aria-labelledby="settings-title"><div class="dialog-top"><h2 id="settings-title">Settings</h2><button class="icon-button" type="button" id="close-settings" aria-label="Close settings">×</button></div>
+  <p>Chats and projects are stored on this Mac. Share a chat to send someone a copy.</p>
+  <button type="button" class="link6" id="device-tools6">Offline &amp; storage</button><label class="pref"><input id="update-wifi" type="checkbox"> Check daily on AC power or at 50% battery and above</label>
+  <label class="pref"><input id="update-wire" type="checkbox"> Also check on Ethernet</label>
+  <details class="update-pair"><summary>News and economic sources</summary><ul id="news-source-times"></ul></details>
+  <details class="update-pair" id="economic-data"><summary>Browse saved economic data</summary>
+    <label for="economic-filter">Country or indicator</label><input type="search" id="economic-filter" placeholder="Vietnam, Treasury, inflation…">
+    <p id="economic-count" role="status"></p><ul id="economic-results"></ul><button type="button" id="economic-more" hidden>Show more series</button>
+  </details>
+  <details class="update-pair study-prefs"><summary>How I learn</summary>
+    <label for="study-preference">Learning and writing preferences for all projects on this Mac</label><textarea id="study-preference" rows="5" maxlength="1200" spellcheck="true"></textarea>
+    <div class="share-actions"><button type="button" id="save-style">Save preferences</button><button type="button" id="reset-style">Restore defaults</button></div>
+    <p id="style-status" role="status"></p>
+    <label for="voice-sample">My writing sample (optional)</label>
+    <textarea id="voice-sample" rows="4" maxlength="3000" spellcheck="true" placeholder="Paste a paragraph you wrote to guide @humanize on this Mac."></textarea>
+    <button type="button" id="save-voice-sample" disabled>Save writing sample</button>
+    <p id="voice-sample-status" role="status"></p></details>
+  <details class="update-pair"><summary>Reply speed on this Mac</summary><p id="speed-policy"></p>
+    <p>Compare two ways of running your current model on calculations, a PDF-style passage and a chart. The test takes a few minutes.</p>
+    <div class="share-actions"><button id="speed-run" type="button" disabled>Compare speed and accuracy</button><button id="speed-stop" type="button" hidden>Stop</button><button id="speed-reset" type="button" disabled>Use standard generation</button></div>
+    <p id="speed-result" role="status"></p><h3>Recent activity</h3><p class="timing-note">Elapsed time on this Mac. First is the first visible answer or drawing. Finish includes local file and model work.</p><div class="session-table-wrap"><table aria-label="Recent session timings"><thead><tr><th>Action</th><th>Sources</th><th>Find</th><th>First</th><th>Finish</th></tr></thead><tbody id="session-timing-rows"></tbody></table></div><p id="session-timing-empty" role="status"></p><button id="clear-session-timings" type="button">Clear timings</button></details>
+  <details class="update-pair"><summary>Test this Mac’s default model</summary><p>Test quick answers, then repeat the two math questions with reasoning enabled. The chat calculator is checked separately.</p><button type="button" id="bench-run">Run local check</button><p id="gpu-report" role="status"></p><p id="bench-result" role="status"></p><p id="bench-reasoned" aria-live="polite" hidden></p><p id="bench-calculator" aria-live="polite" hidden></p><ul id="bench-cases"></ul></details>
+  <details class="update-pair"><summary>Private app releases</summary><p id="channel-state"></p><input id="update-folder" placeholder="Path to your release folder" aria-label="Release folder"><input id="update-fingerprint" placeholder="Publisher fingerprint" aria-label="Publisher fingerprint"><button type="button" id="pair-release">Pair release folder</button><button type="button" id="check-release">Check now</button></details>
+  <details class="update-pair" id="project-options53"><summary>Project instructions and preferred files</summary><div id="project-rules53"></div></details>
+  <details class="update-pair" id="personal-tests53"><summary>Test with my own prompts</summary><p>Use a short, exact expected answer. Enter UNKNOWN to test a question with missing evidence.</p><div id="release-tests53"></div></details>
+  <details class="update-pair"><summary>Learning shortcuts</summary><div class="share-actions"><button type="button" data-learning-skill="quiz">Quiz from my files</button><button type="button" data-learning-skill="overview">Chapter overview</button><button type="button" data-learning-skill="writing">Review my writing</button><button type="button" data-learning-skill="humanize">Humanize in my style</button></div></details>
+  <p id="setting-status" role="status"></p></dialog>
+  <dialog id="chat-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-detail">
+    <form id="chat-action-form">
+      <h2 id="dialog-title"></h2><p id="dialog-detail"></p>
+      <label id="rename-label" hidden>Chat title<input id="rename-title" type="text" maxlength="95" autocomplete="off"></label>
+      <p id="dialog-error" role="alert"></p>
+      <div class="dialog-actions"><button type="button" id="dialog-cancel">Cancel</button><button type="submit" id="dialog-accept"></button></div>
+    </form>
+  </dialog>
+  <script type="module" src="/desk.js"></script>
+<dialog id="original-dialog" aria-labelledby="original-title"><header><h2 id="original-title"></h2><button type="button" id="original-close" aria-label="Close original">×</button></header><p id="original-location" role="status"></p><canvas id="original-page" aria-label="Original PDF page" hidden></canvas><div id="original-text" tabindex="0" aria-label="Selectable original text"></div><div class="original-actions"><button id="original-prev" type="button">Previous page</button><button id="original-next" type="button">Next page</button><button id="original-ask" type="button">Ask about this passage</button></div></dialog></body>
+</html>
