@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>TD Desk · Basic chat</title>
+    <link rel="stylesheet" href="/style6.css" />
+  </head>
+  <body class="basic6">
+    <main>
+      <h1>TD Desk <i>Basic chat</i></h1>
+      <p>A temporary text conversation on this Mac. Keep the launcher open.</p>
+      <div id="history" aria-live="polite"></div>
+      <form id="basic-form">
+        <label for="q">Your question</label
+        ><textarea id="q" rows="4" required></textarea><button>Send</button
+        ><button type="button" id="stop" hidden>Stop</button>
+      </form>
+      <p id="status" role="status"></p>
+    </main>
+    <script type="module" src="/safe6.js"></script>
+  </body>
+</html>
