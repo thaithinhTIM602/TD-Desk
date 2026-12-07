@@ -1,0 +1,113 @@
+TD Desk 6.8.5
+
+New in 6.8.5
+Market graphs read grouped prices, and function plots read grouped coefficients and explicit interval bounds. Checked arithmetic accepts grouped numbers, a Calculate: prefix and Python-style ** powers.
+
+Included since 6.8.4
+Ask for the higher or lower RevPAR, total room revenue, or the dollar difference for two hotels. The calculator compares the supplied USD rates for one night.
+Image requests show when TD Desk is waiting, freeing the chat model, and rendering. An incomplete pack lists the files to repair. Use Stop to cancel, then send the request again. Optional pack downloads check the response type, size and byte range before replacing a partial download.
+On first launch the native helper is tested and compiled. Keep Terminal open. If macOS cannot open the browser, paste the address printed in Terminal into Safari on this Mac.
+
+Workspace regression checks from this extracted folder (Python 3.9+ and Node 22.12+):
+  python3 -B setup/r3_test.py
+  node --test setup/r3.test.mjs setup/release.test.mjs
+
+See Sections-6-12.txt for the first-launch build, new features and on-Mac checks.
+
+TD DESK 6.8.5 · LEARNING ON THIS MAC
+
+16K context and batch comparison
+Open Settings, choose Offline & storage, then run “Compare model batch sizes on this Mac.” Close any active chat reply first. The comparison loads each 16K candidate separately and reports prompt tokens per second, peak engine footprint and a long vision check. A Mac with 16 GB or less requires peak engine footprint below 9 GB. If a candidate wins, quit and reopen TD Desk to use it. Until then the launcher uses 8K. Results are saved in Learning6/device/context-comparison.json inside this edition's Application Support folder.
+
+
+Open the new launcher to use the expanded study shelf, writing tools and offline drawings. For an illustrated example, type “Draw me a banana and an apple together.” FEATURES.txt describes the changes.
+
+Updating from an earlier folder
+Keep the old folder and any model SSD connected for the first launch of this version. Open the launcher in the new folder. It checks the previous installation for matching model files before downloading. Chats, notes and settings still use this Mac’s existing TD Desk data.
+
+Quizzes and scanned readings
+Add your course PDF to a project and ask “Quiz me on hard questions only.” A keyed question bank uses its own choices and explanations. Open a table or figure from the question, choose an answer for feedback, then press Enter for the next question. For a previously imported book scan, choose Refresh scanned text in its source reader.
+
+Drawing on this Mac
+Ask Moon to draw a desk with a chair, a pair of glasses or a bicycle. Auto draws these and other everyday objects immediately. For an unusual design or a detailed scene, use Local image on macOS 26 or later. Open Download Image Model.command once (5.21 GB on a fresh installation), then reopen TD Desk. After setup it works with Wi-Fi off. You can edit a generated picture in the chat, save its PNG or share it.
+
+Pictures and writing in the same chat
+Try “Help me create an image of a banana”, “Draw a bowl with two apples and a bunch of grapes” or “Create a picture of a strawberry”. These editable illustrations work offline without the optional image model. In a fruit scene try “add a mango” or “make the first apple green”. You can also ask for family cartoons, animal drawings, meals, everyday objects or a graph.
+Switch straight to “Write a short email asking my professor for an extension until Friday”. Follow with “Shorter, please” or “Make it warmer”. Ask for an outline, turn bullet points into a first draft, or ask for feedback on a paragraph. To use your voice, save your own example under Settings, How I learn, then ask for a draft “in my style” or paste a passage after @humanize.
+
+Food drawings
+Ask Sun or Moon to draw sushi with salmon. The default is nigiri. Specify maki, inside-out rolls, a hand roll or sashimi for a different serving. Try “add a fried egg”, “move the egg to the left” or “swap salmon for tuna”. These edits work offline and preserve the other food. Compatible sushi drawings already in your chats are refreshed when opened.
+In Moon with Drawing set to Auto, try “draw me broken rice with pork belly”, then “add a fried egg”.
+Try “Draw a bowl of phở with lime, two spring rolls, and iced coffee.” Then say “Move the coffee to the left and add one spring roll.” To chart numbers, type “Graph coffee at $4, tea at $3, and juice at $5.” For an online lookup, expand Official sources below a data reply, review the public search terms, and click Check official sources. Saved readings work offline.
+Main chat opens your ongoing conversation on this Mac. Choose + beside Side chats for a separate topic. Projects can group side chats. In Sun or Moon, try “Draw me a lion.”
+
+Moon can draw a group from the numbers and roles in your question, for example “Draw a family of five with two boys, one girl, a mother and a father.” Choose a family tree when you want a diagram of relationships.
+
+TD Desk preserves formatting and unfinished replies in shared chats. You can restore two different backups of the same project as separate copies. Typed drafts recover after an interrupted save when you reopen the same local address in the same browser. Ask for one short sentence when you want TD Desk to stop after the answer.
+
+During a reply, choose + beside Side chats or another conversation in the sidebar. A second model question waits its turn on this Mac. The sidebar shows Queued or Writing. Select the chat and press Stop to cancel its request. Keep the launcher Terminal window open. After a browser refresh or reopening TD Desk, saved model replies reconnect and queued chats resume. Temporary chats are discarded when closed. If two tabs edit the same draft, look below the composer for Other drafts from this chat.
+
+Ask “Are you sure?” to recheck the arithmetic in a worked answer. TD Desk also checks simple polynomial derivatives and indefinite integrals written as equations. It labels unsupported lines. For a comparison, ask “Compare the deadlines in all my readings.” The answer lists how many files supplied an excerpt and how many it cited. For a persistent chat-specific preference, say “For this chat, use MLA citations.” A later “Switch to APA instead” updates it.
+
+Project backups include the exact source file cited by a moved chat. Backups made by older versions can report a missing original. In @writing, edits use your saved learning and writing preferences. For a trade graph, include your domestic demand and supply equations and the fixed world price.
+
+Study tools is in the chat header. Type a few letters in its search field to find a tool. Earth handles studying and writing, Moon draws graphs and stick conversations, and Sun chooses automatically. Each Mac keeps its own history and projects.
+
+In chat, type @ or click the @ beside Attach image. Choose @quiz for questions from your files, @overview for chapter notes, or @writing followed by your paragraph. Press Send when you are ready. For a file shortcut you can add a filename or a phrase from the notes.
+
+Try these:
+• Choose Study tools → Find my first wrong step, or type “check my steps:” followed by one equation per line.
+• Open Source notes → Reading tools to look up printed pages, trace a spreadsheet formula, or jump from a lecture slide to its recording. Offline dictation and lecture transcription need Download Lecture Model.command once on Wi-Fi.
+• Open Work with this answer beneath a reply to branch, pin it, see its evidence, or export graph data. Use a chat’s ••• menu to move it into a project or delete it. Recently deleted keeps chats for 10 days.
+• In Settings → Offline & storage, run the offline rehearsal, set an optional download budget or verify an encrypted backup. The batch comparison changes settings only when tested answers match and speed improves. Basic chat is available through Open Basic Chat.command.
+
+
+Double-click Open TD Desk.command once, then use ~/Applications/TD Desk.app. If an older copy is open, finish your reply and press Control-C in its launcher before switching. Keep the extracted folder beside your previous folder during the first launch so the installer can reuse your verified models. Open Settings for project rules, preferred sources and your own release tests.
+
+Try “make a chapter quiz” after adding your file, “review my mistakes” after a round, “revise my paragraph: …” for sentence edits, or “graph Qd = 100 - 2P and Qs = 20 + 2P” for a price slider. Open a citation to inspect its highlight or drag over a chart. Saved chats offer Share with choices for messages, drawings and excerpts.
+
+TD Desk 6.8.5 | MacBook · Apple silicon · 16 GB
+Getting started
+1. On the first run, connect to Wi-Fi for the core models. An existing installation reuses the verified local models.
+2. Unzip this folder beside your existing TD Desk folder so the launcher can find previously downloaded models. If TD Desk is already open, let its current reply finish and press Control-C in its launcher Terminal window.
+3. Double-click Open TD Desk.command in this folder. Keep its Terminal window open. TD Desk opens a private local browser tab. Look for TD Desk 6.8.5 beside Settings.
+4. After setup, open the same launcher to use TD Desk offline. Quit with Control-C.
+On repeat launches TD Desk reuses verification of unchanged model files on supported filesystems. It verifies changed files in full and refreshes its check after seven days.
+
+World Development Indicators
+Compare annual GDP, GDP per capita in current US or international dollars, ILO modeled unemployment and current account balances. Try “Compare GDP per capita in Vietnam and South Korea in 2008 and 2024.” Tables preserve the observation year and the edition this Mac actually held by a requested cutoff. Wi-Fi updates check daily.
+
+Government officeholders
+Ask “Who is the president of Brazil?” or “Thủ tướng Việt Nam hiện nay là ai?” TD Desk cites the dated UN Protocol register or a current national or EU listing. For the EU, choose the Commission, Council or Parliament. Country entries reflect the published diplomatic register. The answer includes the last available date when offline. For U.S. presidential history, a year can include several officeholders. Try “Who was the U.S. president in 1881?”
+
+Learning and writing
+Sun chooses a mode. Earth studies and writes. Moon draws. Clicking a planet and choosing its menu entry are linked. For a speech comic, choose Moon and ask “Create a simple convo between two random characters.” For a subject, try “Draw two students talking about opportunity cost.” For a numeric graph, ask “Plot y = 2x + 1 from x = 0 to 4.” Select a point or refer to the axis labels when asking a follow-up.
+
+Projects and files
+Choose + New project in the sidebar. A new side chat opened inside a project belongs to it. Open a chat and choose Move to project in the top bar or in its ⋯ menu. You can also drag a chat onto a project name. Source notes shows the files for the selected project. All chats searches across your history. Archive a finished subject through its project menu. Reopen it under Archived projects. Deleted chats can be restored for ten days. Expiration is checked while TD Desk runs and again after restart.
+Drafts and conversations autosave outside the downloaded folder. Each Mac has its own chats, files and settings. Share opens a local HTML download including the drawings. Copy text is also available. Export includes the conversation text; text you quoted from a file in the conversation will be included. Original attachments are excluded.
+Settings controls Wi-Fi checks and a private signed release folder. Releases update the software independently on each Mac. No chat or project is published with a release.
+Install optional models only if you want another model. Download the corresponding model while online, quit and reopen TD Desk, then select it in chat. The default model is suitable for the everyday learning workflow.
+
+Follow up on an explanation
+After plotting Qd = 100 - 2P and Qs = 20 + 2P, ask “Where did the 60 come from?” or “What if the price is 25 instead?” TD Desk can show the calculation from the graph. When you use files, open the source passages below an answer to check the original page.
+
+Personal preferences and reply speed
+Open Settings and expand How I learn to see or edit the instructions used for study replies. You can also say “Remember that I prefer examples from daily life.” Preferences stay on this Mac. In Settings, open Reply speed on this Mac and choose Compare speed and accuracy to test the default model. Keep the launcher running. TD Desk compares two ways of generating answers using the same model. Reopen the launcher to apply the result. Run the comparison separately on the other Mac.
+
+
+Read, select and check
+Open Source notes and choose Read next to a project file. For a PDF, use Previous page or Next page. Highlight a sentence in the selectable text below the page and choose Ask about highlighted text.
+In a reply, select a number, a sentence, an “Ask about step” button, or a point on a graph. Choose Explain for a quick follow-up, or type your own question with the selection in the composer. Click × to clear it.
+Type “you sure?” after an answer to check it against your active sources. TD Desk can reopen the original PDF page or Office passage, quote it, and redo simple arithmetic or linear market-equilibrium calculations. For other claims it compares local model readings with the original excerpts. If it cannot substantiate the claim it says so. The mini also respects your chosen source file.
+In Settings, expand Reply speed on this Mac to see how long opening a file, finding evidence, showing the first answer and finishing actually took. Clear timings at any time. An unchanged chapter can supply the same passages for a direct follow-up. Each Mac measures its own sessions.
+
+In chat, Enter sends and clears the composer. Shift+Enter adds a line. While a reply is being written, Enter queues one follow-up. After Stop, an error or reopening the chat, choose Send queued question or Edit queued question. In Settings, Run local check shows the raw model and the chat calculator separately.
+
+Politics, business and securities markets
+1. Open Settings → News and economic sources. Leave Wi-Fi checks enabled, then open Browse saved economic data to see the latest saved observation, its period and its source. Each Mac keeps its own copy.
+2. In Source notes, leave “Use relevant saved public sources” on. You can ask ordinary questions in chat. Try “What changes at 3:55 a.m. under Nasdaq’s announced 23/5 plan?” or “What was Vietnam’s annual real GDP growth in 2025 according to the World Bank?”
+3. To bring coursework into the answer, import a reading, enable “Answer from my notes,” and ask for the comparison explicitly. For example, “Compare my notes in Macro Lecture.txt with the latest UK inflation rate.”
+4. Automatic updates check at noon local time or when you open TD Desk, at most once per local calendar day. They use your configured network on AC power or at 50% battery and above. A skipped low-battery check leaves the daily update available for the next launch or scheduled check. Refresh now is available on battery. Unchanged readings stay on disk; a small status file records the check.
+
+To compare the two sides of a stock quote offline, try “Bid $99.90, ask $100.10. What is the spread in basis points?”

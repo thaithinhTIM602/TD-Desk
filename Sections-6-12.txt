@@ -1,0 +1,80 @@
+TD Desk 6.8.5 | Sections 6–12 | 16 GB M2 MacBook
+
+6.8.5 release checks
+The browser title, Settings, release file, launcher, and compiled helper identify version 6.8.5.
+The hotel calculator handles room count, occupancy, and USD ADR in any order for two single-night comparisons. Both displayed outcomes use cents. Daily revenue is calculated from the full rate before rounding.
+The image setup check has a 12-second response deadline. Rendering has a 15-minute limit after chat unloads. Stop cancels the request. Corrupt or truncated PNG responses are rejected.
+A completed streamed reply can finish immediately when the server sends its finish reason. Concurrent launches share a native build lock in the extracted kit.
+
+Offline checks from this extracted folder (Python 3.9+ and Node 22.12+):
+  python3 -B setup/section5.py catalog
+  python3 -B setup/section_checks.py offline
+  python3 -B setup/process_test.py
+  node setup/quiz.test.mjs
+  node setup/rerank.test.mjs
+  node setup/runtime.test.mjs
+
+On Apple Silicon, the following also checks and builds the native helper without starting any models:
+  /bin/zsh setup/prepare-sections.zsh --test
+  ./engine/desk-web-mac-arm64 -sections-build
+
+Use this entire extracted folder. Quit the previous Desk Terminal with Control-C. Open Open TD Desk.command here. The first normal launch builds the revised native helper, runs its Go tests, checks its signature, and replaces the helper only after success. It uses a local Go 1.25+ compiler if available, otherwise a private temporary download of the pinned Go 1.25.4 toolchain (about 55 MB). An offline first build requires a local compiler. Once built, this kit can be used offline with its installed weights. The speech-only downloader can run before the native build. The unchanged bundled 6.8.3 helper handles that download.
+
+Run the commands below from this extracted folder in Terminal. Python checks need Python 3.9 or newer. All fixtures and scores in the offline tests are synthetic. No hardware timings are supplied.
+
+Local recheck
+  python3 setup/section5.py catalog
+  python3 setup/section_checks.py offline
+  /bin/zsh setup/prepare-sections.zsh --test
+  node setup/quiz.test.mjs
+  node setup/rerank.test.mjs
+The two JS test commands require Node 22.12+. The normal browser-based quiz needs no Node installation. The Go command reruns the original GPU, reasoning and context tests and the new tests. After the normal core download, use python3 setup/section5.py installed to hash installed assets. To repeat the prior Qwen vision comparison, close Desk and run python3 setup/section5.py vision. Its F16/Q8 results remain a separate test.
+
+With Desk running, recheck Sections 1–4:
+  python3 setup/section_checks.py regression
+  /bin/zsh setup/retrieval-check.zsh
+The first command warms the model and reads the actual offload count, live reasoning budgets and active context. It also checks the reranker against two passages. The second opens the original retrieval evaluation for your course PDFs. The prior 19/20 tie is historical. For the outstanding Section 3 16K M2 peak-memory and throughput comparison, use the existing Settings context comparison on the 16 GB M2. The smoke test does not exercise a near-full context.
+
+6. Speech
+  /bin/zsh "./Download Lecture Model.command"
+  /bin/zsh setup/speech-check.zsh
+The first command installs multilingual Whisper Small in this kit. The second creates a temporary kit with an empty model directory, runs the actual speech-only launcher, checks that only Small was acquired, verifies its bytes and digest, then transcribes a fixed English WAV using automatic language detection. Expected phrase: “The hotel has a blue door.” On the mini a neighboring verified file may be reused. On a clean Mac this downloads the 487,601,967-byte model. The test may require a second transfer. The temporary directory is removed afterward. Real audio can also be imported in Lecture tools after reopening Desk. Small replaces Base for speech; no model is needed for typing. The larger model can increase peak memory while transcribing.
+
+7. Speculative decoding
+The shipped Settings speed comparison uses single-model ngram drafting. It now compares ten distinct prompts, twice per variant, reverses the second run order and excludes the warm-up. The native test verifies the prompt count. The separate command below compares actual target and draft model files. It never selects a draft model for regular chat.
+
+Close Desk first. The separate runner uses bundled llama.cpp b12909 and one local server at a time. A second model increases memory use. Use AC power, close other heavy apps and stop if macOS shows memory pressure. The test uses a 4096-token text context.
+
+  mkdir -p models
+  curl -fL --retry 2 -C - -o models/Qwen3.5-0.8B-Q4_K_M.gguf.partial 'https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/330f5480e4de94807373647d485c4aef67776f8c/Qwen3.5-0.8B-Q4_K_M.gguf'
+  (cd models && echo 'bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517  Qwen3.5-0.8B-Q4_K_M.gguf.partial' | shasum -a 256 -c - && mv -n Qwen3.5-0.8B-Q4_K_M.gguf.partial Qwen3.5-0.8B-Q4_K_M.gguf)
+  python3 setup/section_checks.py spec
+Target: installed personalized Qwen3.5 9B Q4_K_M. Draft: Qwen3.5 0.8B Q4_K_M, 532,517,120 extra bytes on disk plus runtime memory.
+
+The runner verifies asset pins, hashes and identifies the engine, checks its flags, and runs baseline–draft–draft–baseline on identical prompts. Each variant has a warm-up. It records raw outputs, finish reasons, per-request timings and median wall time. Positive proposed and accepted draft counts are required to confirm drafting. Startup failure or absent counters is inconclusive; see the saved log. Output agreement and measured speed are separate from support. Inspect all 20 paired outputs before making any default change.
+
+8. Structured quizzes
+Ask “Quiz me on opportunity cost.” Generated topic quizzes require five distinct questions, four distinct options per question, one zero-based answer index and an explanation. Invalid JSON or invalid items trigger at most two additional attempts. A cancelled request stops immediately. Source-grounded replacements also require an exact supporting quotation. If those attempts fail, the original question remains available.
+
+9. Economics benchmark
+With Desk running and idle:
+  python3 setup/section_checks.py economics
+This runs 30 numerical, known-answer questions for each installed chat tier advertised by the running kit, including the default. The key is in setup/economics.json. It requests numeric answers only and saves the actual outputs, strict scores, latency and engine-reported decode speed. Missing or failed runs are identified. This measures numerical economics and hotel metrics. It does not grade essay quality.
+
+10. Optional FLUX.2 Klein 4B
+  /bin/zsh "./Download Image Model.command"
+Quit and reopen Desk, then run:
+  python3 setup/section_checks.py image
+Requires the bundled renderer to start on a compatible Mac (macOS 26+ per the supplied build). The test hashes all three assets, warms chat, asks the ordinary image endpoint to render, and requires both a PNG and confirmation from the server that the chat router reported unload before sd-cli launched. The inference lock covers the render. The separate retrieval worker is outside the chat-router check. The optional image pack is roughly 5.21 GB. This check does not measure peak renderer memory.
+
+11. Automatic refresher
+The noon local launchd schedule and existing startup/reconnect checks share the daily stamp. Automatic checks require configured network access and AC power or at least 50% on battery. Below 50% on battery, or if the reading is unavailable, they defer without consuming today's check. Manual refresh remains available. Crossing 50% alone does not schedule a new run. A plugged-in or battery-free mini is eligible on AC. HTTP client and conditional feed requests have a 22-second timeout. Native tests cover a stalled response before headers and during the body, as well as the battery threshold.
+
+12. Engine release comparison
+Keep the current and candidate runtimes in separate directories with their matching dylibs. Quit Desk. To compare the bundled build against the usual Homebrew candidate:
+  /opt/homebrew/opt/llama.cpp/bin/llama-server --version
+  python3 setup/section_checks.py release /opt/homebrew/opt/llama.cpp/bin/llama-server
+For a downloaded release, substitute the absolute path to its llama-server. The runner uses the same launcher feature check on both executables, records versions and binary hashes, verifies the exact model, and applies identical settings and ten prompts in two counterbalanced rounds per build. Review output differences, finish reasons, decode timings and median wall time. Repeat on the same Mac, power source and thermal conditions. Candidate adoption is a separate release decision. For a distributable bundled update, pin the new archive and verified tree in engine/mac-runtime.go and rerun the router, image, retrieval, reasoning and context tests before publishing. The app's ordinary launcher still prefers a compatible Homebrew engine.
+
+Results
+Local verification JSON and logs are saved under ~/Library/Application Support/TD Desk/Verification/. Hardware results are available only after running the corresponding command.

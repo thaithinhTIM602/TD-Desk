@@ -1,0 +1,11 @@
+# Model weights and third-party binaries are fetched by the Download scripts, not stored here
+models/
+*.gguf
+engine/*.tar.gz
+engine/*.zip
+engine/*.gz
+engine/desk-web-mac-arm64
+
+# Local app data and caches
+reference-cache.json
+.DS_Store

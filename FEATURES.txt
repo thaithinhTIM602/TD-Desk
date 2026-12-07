@@ -1,0 +1,337 @@
+TD Desk 6.8.5 | MacBook and Mac mini
+
+What changed in 6.7.4
+The offline shelf now has 219 source-linked readings and 156 short explanations. It includes banking, trade, political institutions, international economics, exchange operations, securities settlement in 20 markets, and bank or brokerage protection in 13 jurisdictions. Ask “How is liquidity different from solvency?” or “Compare regular stock settlement in South Africa and Mexico.” Open a cited source to see where the answer came from. When asking about your own course files, you can name the readings to include or exclude and open the cited page.
+
+For a trading question, name the venue and the date. TD Desk distinguishes an announced overnight schedule from a confirmed live session, identifies the trading day associated with overnight orders and checks U.S. stock settlement against both trading and clearing holidays. It flags dates when a clearing schedule is provisional.
+
+For writing, try “Make this easier to understand” followed by your passage. For a draft, specify what it should say and the length. Follow-up requests can shorten the draft or edit just one paragraph. The chat keeps explicit style instructions until you change them. On a slow start, the progress message shows how much of the request the model has read when the engine reports it.
+
+The built-in illustration set covers 37 fruits, with separate forms including grapes and a grape bunch. Try “Draw me a banana and an apple together,” then “make the apple green.” These drawings work offline. For photorealistic pictures, use the optional local image model described in START-HERE.txt.
+
+Wi-Fi refresh now checks 28 news feeds for new material when due. The last successful copy stays available offline. Brazilian policy-rate data includes the effective date, and date-only news items keep the publisher’s calendar day. To inspect sources and update times, open Settings and choose News and economic sources.
+
+For classroom calculations, give TD Desk the figures in the question. Try “My ETF fell 2% while its benchmark fell 5%. Which did better?” or “Inflation fell from 6% to 3%. Start with a $100 basket before year one. What does it cost over two years?” TD Desk checks the calculations against your inputs. Questions about actual inflation use the dated releases.
+
+For research and writing, try “Who sends a U.S. tariff payment to Customs and who actually bears the economic cost?” or “Write a two-sentence email asking my professor whether the study guide covers exchange-rate calculations.” A request to ask someone about a class keeps the question open for the recipient.
+
+If the local source search service stops, the main chat engine can take over searches while the conversation stays open. The first answer after a switch can take longer as the model reloads.
+
+Earlier changes in 6.6.0
+Short questions get a direct answer by default. You can still ask for a full explanation. Try “Rewrite just the second paragraph,” “Give me the gist of adverse selection,” or “Draw a dragon fruit and a mangosteen.” Built-in fruit illustrations cover 23 fruits, with extra forms such as grape bunches and watermelon slices.
+
+For a checked calculation, try “Find the sample variance of 2, 4, 6” or “What is the midpoint? Bid $49, ask $51.” TD Desk uses the numbers in your question. For a schedule, name the exchange. The offline shelf included 90 source-linked readings in 6.6.0. In Settings, “News and economic sources” shows the update status on this Mac.
+
+The 100 improvements introduced in 6.6.0
+
+Edit just the requested part
+1. Revise the second body paragraph while preserving the greeting and sign-off.
+2. Select a paragraph by its number, including “paragraph #3.”
+3. Select the next-to-last paragraph even when a new one is inserted.
+4. Revise only the opening sentence of a longer passage.
+5. Revise only the final sentence across paragraph breaks.
+6. Select a numbered sentence without splitting a title or a decimal.
+7. Select a bullet’s text while preserving its marker, indentation and neighbors.
+8. Edit an email subject separately from the message body.
+9. Give a newly pasted draft priority over an earlier draft for a targeted edit.
+10. Catch an out-of-range edit before sending the draft to the model.
+
+Work with the draft you supplied
+11. Count words locally, including contractions, hyphenated terms and decimal amounts.
+12. Count visible characters, treating a joined emoji as one character.
+13. Count characters excluding spaces, including spaces between lines.
+14. Count sentences while keeping common titles attached to names.
+15. Count paragraphs across consecutive blank lines.
+16. Say exactly how many words remain, exceed the cap, or meet it.
+17. Count a selected passage or the previous reply without requiring another paste.
+18. Remove repeated whole paragraphs only when asked, retaining their original order.
+19. Convert a pasted bullet list into a numbered list without rewriting its items.
+20. Turn a list into a checklist while preserving the item text.
+
+Choose the length and format
+21. Recognize requests for the gist and ask for one compact paragraph.
+22. Handle answer-only requests while preserving needed units or sources.
+23. Send the requested bullet count to the model, including counts written as words.
+24. Recognize sentence ranges such as two to three sentences.
+25. Pass an explicit word cap to the model, including a strict “under” request.
+26. Keep quoted length instructions from changing the format of the actual reply.
+27. Give short ordinary questions a smaller response allowance than long-form work.
+28. Keep room for a full derivation when the user asks to see it.
+29. Remove an unsolicited closing offer from a short reply while preserving code blocks.
+30. Leave room for a difficult calculation’s reasoning when its visible answer should be short.
+
+Choose when to think further
+31. Use deeper reasoning to reconcile conflicting forecasts.
+32. Identify the assumption driving a conclusion.
+33. Reconsider a conclusion when an assumption changes.
+34. Weigh several criteria when ranking alternatives.
+35. Investigate why two results disagree.
+36. Check whether an argument’s conclusion still follows.
+37. Reason through a sensitivity analysis.
+38. Treat a request to double-check the math as a reason to slow down.
+39. Honor a request to skip deep thinking for an ordinary reasoning question.
+40. Keep routine translation quick even when the passage mentions reasoning.
+
+Calculate from supplied market data
+41. Calculate the midpoint of a supplied bid and ask.
+42. Report a quoted dollar spread in cents per share.
+43. Calculate half the spread in the quote’s currency.
+44. Calculate annual dividend yield from a dividend per share and share price.
+45. Calculate the price-only return, including a loss.
+46. Include a supplied cash dividend in the total holding-period return.
+47. Calculate market capitalization with a named share-count scale.
+48. Show signed changes in basis points for two stated rates.
+49. Distinguish percentage-point movements from percent returns.
+50. Calculate P/E from positive earnings and flag nonpositive earnings.
+
+Convert world market times
+51. Accept day-first written dates in international time conversions.
+52. Interpret noon as local midday.
+53. Interpret midnight at the beginning of the supplied local date.
+54. Show multiple destinations for the same instant, including day rollovers.
+55. Ask which date to use if a prompt contains two complete dates.
+56. Ask for the month in words or ISO order on ambiguous numeric dates.
+57. Resolve ambiguous time-zone abbreviations by asking for a city.
+58. Recognize Zurich and Johannesburg by city for cross-market comparisons.
+59. Convert Gulf and Southeast Asian times using Dubai and Bangkok.
+60. Handle Auckland’s southern-hemisphere offset on a user-supplied date.
+
+Draw and edit fruit offline
+61. Draw dragon fruit offline with bracts and speckled flesh.
+62. Draw rambutan offline with hair-like spines.
+63. Draw durian offline with a spiked shell.
+64. Draw papaya offline with an open seed cavity.
+65. Draw star fruit offline with a star-shaped cross-section.
+66. Draw pomegranate offline with a crown and individual arils.
+67. Draw mangosteen offline with a purple rind and pale segments.
+68. Draw coconut offline with a fibrous shell and cut half.
+69. Recolor the sole object with a follow-up such as “make it green.”
+70. Move the sole object with “move it left,” and ask which one in a mixed scene.
+
+Check statistics from a list
+71. Find the arithmetic mean of a supplied list.
+72. Find the median of an even or odd list after sorting.
+73. Find a range that includes negative observations.
+74. Report tied modes and identify lists with no repeated value.
+75. Calculate sample variance with n minus one.
+76. Calculate population variance with n.
+77. Take the square root of sample variance for sample standard deviation.
+78. Calculate population standard deviation from all observations.
+79. Find the mean absolute deviation about the mean.
+80. Total signed observations in a supplied list.
+
+Receive a reply reliably
+81. Join multiline data fields into one valid streamed message.
+82. Accept carriage-return frames as well as split CRLF boundaries.
+83. Stop at the completion marker even if the connection sends extra garbage.
+84. Read typed text fragments and omit reasoning or tool fragments from the visible answer.
+85. Use the primary completion when engines supply multiple choices in a frame.
+86. Read an ordinary JSON completion from a compatible local engine.
+87. Keep heartbeat chatter from hiding a stalled reply indefinitely.
+88. Bound an incomplete stream frame so a broken local response cannot grow without limit.
+89. Surface an engine’s error and release the reader when decoding fails.
+90. Show a readable retry message for malformed streamed JSON.
+
+Chat, news and course readings
+91. Show text as it arrives in Basic Chat and prevent a second concurrent send.
+92. Keep a stopped partial answer visible and exclude it from future model context.
+93. Restore a failed Basic Chat prompt while preserving newer typing and clearing empty reply rows.
+94. Limit simultaneous publisher fetches to six so updates leave resources for chat.
+95. Prioritize due news feeds and keep interrupted publishers eligible at the next check.
+96. Wi-Fi reconnects leave the daily schedule intact.
+97. Find the FDIC’s claim-priority order for failed-bank shareholders and depositors.
+98. Find Treasury’s distinction between a general license and a specific sanctions license.
+99. Find the WTO evidence standard for a safeguard versus anti-dumping duties.
+100. Trace differences between net income and operating cash flow to the SEC guide.
+
+Pictures and writing
+Ask for a fruit by name or draw several together. A fruit bowl can contain a specific number of apples, bananas, peaches or other fruit. Follow up to add, remove or recolor an item. The built-in drawings can be saved as SVGs. For photorealistic scenes or a painting style use Local image.
+Ask the same chat for a first draft, an outline or feedback. “Shorter, please” refers to the preceding draft. To draft in your own voice, save a sample in Settings under How I learn and ask for a draft “in my style”.
+
+Politics, business and world markets
+Ask an ordinary chat question with “Use relevant saved public sources” enabled. The local readings cover politics, geopolitics and policy, financial statements, international economics and securities markets. For example, compare TARP disbursements with its lifetime cost, an SEC filing with an earnings headline, or U.S. 23/5 plans with the regular trading day in Tokyo, Shanghai or Vietnam.
+
+In Settings, open “News and economic sources” to see publisher checks and “Browse saved economic data” to find a series by country or subject. Values show their observation period, original source and any available estimate or revision label. On an as-of question, TD Desk uses only evidence it had captured by the cutoff. A date alone runs through the end of that day on this Mac. An exact intraday cutoff can be entered as 2026-12-04T09:30:00-05:00. The built-in snapshot works before your first download. A publisher’s newest annual or month-end statistic can be older than today. GovInfo’s enrolled bills and slip laws and UK Parliament’s bill updates link to the official record. The feed timestamps show when the publisher posted a copy. Check the legislation for the passage or effective date.
+
+Quotes, dates and course notes
+For a conversion, give the amount, the two currencies and the day. You can also ask “What was the 10-year minus 2-year Treasury spread?” or “What time is 9 p.m. Eastern on December 6, 2026, in Vietnam?” The exchange rate table contains dated ECB reference rates. Broker order books are needed for executable securities prices. To compare a class example with a public figure, import the reading, then ask “Compare my notes in Macro Lecture.txt with the latest UK inflation rate.” Asking to use only a file keeps the answer scoped to that reading.
+
+Automatic source checks
+Automatic updates check at noon local time or when you open TD Desk, at most once per local calendar day. They use your configured network on AC power or at 50% battery and above. A skipped low-battery check leaves the daily update available for the next launch or scheduled check. Refresh now is available on battery. Unchanged readings stay on disk; a small status file records the check.
+
+6.4.6 course readings and practice
+A quiz from an imported question bank can use the original choices, answer key, feedback and difficulty. Ask “Quiz me on hard questions only.” Open a linked figure or table before answering. TD Desk skips an item when it cannot identify all the choices or the supporting figure. A question may continue onto the next PDF page.
+For scanned books with two facing pages, the reader checks the page gutter before it puts a passage into chat. Use Refresh scanned text on a previously imported scanned PDF. For a digitally printed course handout imported in an earlier version, reimport the original to pick up the improved placement of margin labels, subscripts and superscripts.
+Small bilingual screenshots use both local language packs. Uncertain words and numbers can be checked against their original location. The writing review also checks amounts and units when revising a sentence. A draft can be rewritten even if a separately requested fact check still needs an attachment.
+
+6.4.5 writing, study and screenshots
+Plain-language and @humanize edits recognize short requests and protect rates, conditions, author attributions and existing email signatures. Longer ordinary edits work through the paragraphs in order.
+Follow-up corrections use the preceding turn. Saved-note keyword search and the offline reference shelf skip unrelated material. The shelf now includes short sourced entries on mortgage securities, Treasury’s Citigroup investment and Python input.
+A small screenshot with uncertain figures, citation words or short codes may get a second reading. You can check unresolved text against the original before using it in an answer.
+For a purchase with a simple cash-back rate, ask for the reward or the cost after rewards.
+
+6.4.4 writing, sources and graphs
+When an edit changes a payment or loses a citation, TD Desk can try again and label a simpler local edit. Both editions let each chat focus on a file. Naming another file uses it for that question.
+Natural edit requests such as “improve the wording,” “fix the grammar,” “make this flow better,” “make this less wordy” and “clean up this paragraph” now enter the writing editor directly. A new standalone topic no longer revives an older answer just because the two prompts share one broad word.
+Plain-language requests such as “put this in simpler terms,” “say this more clearly,” “word this more simply,” “explain this in plain English” and “improve clarity here” also enter the editor when followed by a draft.
+“What about inflation?” and similar questions with a named new subject start a fresh topic; pronoun follow-ups such as “What about it?” still use the earlier answer.
+Scene follow-ups understand “next to,” “beside,” “above,” “below” and “under” without duplicating the reference object.
+Graph a sine or cosine, square root, logarithm, exponential, absolute value or simple reciprocal over a numeric interval. A price ceiling can be set a percentage below equilibrium. In a small table, ask for the median, a count above a threshold, or the change between two named rows.
+The optional illustration pack can reuse verified files from the last installation, including a connected SSD.
+A new side chat accepts typing once its saved draft is loaded. The model check shows which questions ran and lists unavailable checks separately.
+
+6.4.3 writing, chat and visuals
+@humanize can use a writing sample together with requested notes. For a plain rewrite, paste your passage. For a fact check too, say so. The editor checks for changed amounts, citations and some common reversals of who paid or owed whom.
+Readable files stay available for keyword search if the local search model is unavailable. Add the same file again to complete its meaning-based index.
+Sun respects requests to leave notes out. Refunds, pass-rate comparisons, exchange-rate changes and supported polynomial calculus questions can use a checked calculation.
+Moon distinguishes a prepared dish from a living animal. If a scene needs the optional image model, it tells you how to enable it.
+The launcher can find verified model files in the last successfully opened folder, including a connected external drive.
+
+6.4.2 writing
+Ask to rewrite a pasted passage in plain language, or type @humanize followed by a draft for a rewrite in your own style. Add an optional example in Settings under How I learn.
+
+6.4.1 answers and local checks
+Sun uses relevant notes for each question and carries the subject into follow-ups. The local check measures quick model answers, model answers with math reasoning, and the chat calculator. Moon is labeled Visual.
+
+6.4.0 food illustrations
+Salmon, sushi rice and egg whites and yolks have distinct shapes. Sushi style, piece counts and sides are retained in chat, downloaded drawings and shared HTML.
+100 additions and where to use them
+
+Open Study tools in the chat header. Search for the words in quotation marks below, or choose the area from the menu. Source notes has a Reading tools shortcut. Features marked automatic run during the relevant task. Models and data stay on the Mac running TD Desk. Both editions include the same 100 features.
+
+Saved model replies resume after a browser refresh. Project backups keep originals used in moved chats. Worked math checks read written conclusions as well as equations. Moon calculates free trade, per-unit import tariffs and import quotas at a stated world price.
+
+Ask Moon to draw broken rice with pork belly, then add a fried egg to the same plate. For other dishes the local model can choose a silhouette, filling and texture for the illustration. A recipe diagram can still be requested explicitly.
+
+You can draw and edit everyday scenes, shade exact fractions, and graph pasted prices or values. Small tables retain their missing entries. Look under Official sources on factual data replies to check public sources and save dated excerpts on this Mac.
+
+Learning and everyday chat
+01. Enter algebra steps or a confirmed photo in “Find my first wrong step.” The checker identifies the first unequal step it can verify and describes the check. It flags unsupported expressions.
+02. Reopen a long chat. On compatible llama-server engines TD Desk saves and restores a local model prompt checkpoint; it checks the model files, project sources and instructions before reuse.
+03. Choose “Inspect sentence sources and requested parts” under a reply to see likely source wording, inference and examples alongside relevant passages. Labels are reading aids.
+04. The same reply tool checks requested parts such as a specified number of examples, a comparison or a graph. Missing parts are flagged.
+05. Automatic. Replacing a cited original triggers a check for changed or missing passages in earlier replies.
+06. In “Check my graph sketch,” draw your graph and compare the axes, direction and shape with the expected relationship.
+07. Use “Practice questions due for review.” Correct, incorrect and guessed answers determine the next review date on this Mac.
+08. Choose “Branch here” on a reply. The new chat contains the conversation up to that point.
+09. Open “Listen to the moment a slide was explained,” supply slides and lecture audio, and click a matched slide to seek to its timestamp. Speech needs its optional model.
+10. Save your own expected answers and citations in Settings. Signed update trials compare them and flag slower starts or finishes when a previous timed result exists.
+
+Responsiveness
+11. Automatic. Foreground replies get priority over background indexing and model warm-up.
+12. Choose priority pages during PDF import to read an assigned section first.
+13. Resume an interrupted PDF import on the same Mac. Completed page extraction is checkpointed locally when its original and OCR settings match.
+14. Long chats initially show the most recent turns. Choose the earlier-messages button to reveal more.
+15. Open an original PDF page twice. TD Desk reuses a saved preview if the original and rendering parameters match.
+16. Select text in a streamed response. Finished paragraphs keep their place while the active paragraph grows.
+17. Type a follow-up while an answer is streaming, then choose “Queue follow-up.” Choose the queued item to edit it before it sends.
+18. Automatic. File and source-image thumbnails are decoded when they come into view.
+19. Use “Search exact words across chats, files and drawings” for literal file and chat lookup without a model call.
+20. In Offline & storage, run “Compare model batch sizes on this Mac.” It compares the same weights on your hardware before applying a change.
+
+Reading original files
+21. Text PDF import detects separate body columns and reads each column in order.
+22. When a table continues between PDF pages, the reader looks for repeated headers and labels the continuation.
+23. In Reading tools choose Footnote, enter the number and jump to the matching note.
+24. In Reading tools choose Printed page. When the PDF includes printed page labels, the reader maps the label to its physical PDF page.
+25. Use “Confirm a photographed equation.” Review uncertain symbols and edit the transcription before sending it to the math checker.
+26. Import a PowerPoint file to include available presenter notes with the corresponding slides.
+27. In Reading tools choose Chapter to navigate PDF bookmarks and recognized chapter headings.
+28. Use “Compare two editions of a reading” to display additions and removals between two imported originals.
+29. In “Trace an Excel formula,” choose a workbook, sheet and cell. Follow supported precedents, including references across sheets.
+30. “Compare visible and hidden spreadsheet rows” separates visible values and values on rows the workbook marks hidden, including saved filters.
+
+Reasoning
+31. Ask a question based on a questionable premise. The chat checks assumptions; supported standard examples give a direct correction.
+32. Use “Check causal wording” to inspect whether the evidence supports a causal claim.
+33. “Check the population, place and year” compares the scope of a claim to the passage that supports it.
+34. “Calculate an exact fraction” preserves rational values through arithmetic.
+35. “Compare weighted and unweighted means” shows how each observation’s weight changes the result.
+36. “Track units through a calculation” checks multiplication, division and cancellation in supported unit expressions.
+37. “Find domain restrictions” identifies exclusions and constraints for supported expressions.
+38. “Test candidate solutions” substitutes each proposed root back into the original equation.
+39. “Verify a derivative” compares a proposed derivative with symbolic and numerical checks for supported expressions.
+40. “Calculate a verified range” checks bounds and interior extrema for supported linear and quadratic functions.
+
+Moon and visuals
+41. “Shift demand or move along it” distinguishes an entire curve shift from a new price on the same curve.
+42. “Bring two points together” animates a secant approaching the tangent.
+43. In “Plot worksheet columns,” select a data point to see its original worksheet row.
+44. “Compare linear and log axes” shows the same values under both scales and identifies nonpositive values that cannot be logged.
+45. In “Trace evidence on a concept map,” select an arrow to inspect its supporting passage.
+46. “Plot a timeline with uncertain dates” displays intervals for estimated dates.
+47. Save two characters in “Save recurring stick characters.” Moon can reuse them in future illustrated conversations in this project.
+48. Open an illustrated conversation and choose “Export an animated comic.” The exported HTML plays the panels offline.
+49. “Dictate an offline question” uses a microphone or an audio file and your installed local speech model.
+50. “Read approximate points from a chart image” calibrates the axes and converts the position you click into estimated values.
+
+Earth and practice
+51. In “Reveal one hint at a time,” open the nudge, rule and worked step when you need them.
+52. “Check how I explained it” compares your own explanation to the topic and source material.
+53. “Five questions with confidence” lets you mark sure versus guessed and gives feedback after each answer.
+54. “Why was each choice tempting?” explains likely distractor reasoning.
+55. “Practice exact wording from a passage” builds a fill-in-the-blank exercise from the supplied wording.
+56. “Start a timed five-question exam” runs a five-question session and shows its score.
+57. “Compare cases differing in one assumption” generates a pair with one stated change.
+58. “Try it in another setting” applies a concept to a new situation of your choice.
+59. “Plan backward from an exam” schedules study blocks against an exam date and time budget.
+60. “Print a practice set and separate answer key” gives you distinct student and key views.
+
+Writing
+61. “Reverse-outline a draft” identifies each paragraph’s main job.
+62. “Find paragraphs drifting from the thesis” checks alignment with the thesis you supply.
+63. “Connect a quotation to the claim” helps explain the missing logical link.
+64. “Find the strongest counterargument” works from the project’s own evidence and identifies missing support.
+65. “Rewrite with protected passages” lets you keep exact wording intact.
+66. “Compare and restore paragraphs” shows differences and lets you keep or restore individual passages.
+67. “Preview actual printed pages” paginates the draft at the chosen paper settings.
+68. “Format a confirmed book citation” creates an MLA or APA entry from metadata you confirm.
+69. “Audit references against in-text citations” flags entries and citations that appear unmatched.
+70. “Read a draft aloud sentence by sentence” uses a locally available voice and highlights each sentence.
+
+Personal preferences
+71. “Teach TD Desk a subject nickname” maps your short names to the intended topic.
+72. Ask about “the other graph” in a chat with multiple figures. Select the drawing you meant.
+73. “Reuse the structure of an earlier answer” carries over organization without carrying over its facts.
+74. “Set an instruction with an expiry” can limit it to one reply, a chat or a project.
+75. Repeating a correction can surface a prompt to remember it. You choose whether to save it.
+76. Under a reply, open “Review corrections and preferences for a reply” to see what was used and skip a preference for the next answer.
+77. “Start a temporary chat” keeps the conversation out of saved history, search and learning memory.
+78. “Build an English and Vietnamese glossary” stores subject-specific translations and definitions locally.
+79. “Save and fill a reusable prompt” lets you replace named blanks each time.
+80. “Expand a short answer in layers” offers intuition, an example or a derivation.
+
+Projects and sharing
+81. “Pin a reply or reopen a bookmark” builds a project board linked to the original messages.
+82. Search across projects for saved chats, original passages and drawings, or restrict the search to a project and result type.
+83. “Start a project with these settings” copies selected instructions, prompts and glossary into an empty project.
+84. “Read two chats side by side” opens a comparison in one view.
+85. “Leave a note for next time” saves where you stopped in each project.
+86. “Suggest which chats belong in a project” offers batch moves. Review the selection before moving anything.
+87. Choose Share and select redaction to remove emails, student identifiers and names you specify from the exported copy. Check the preview for other personal details.
+88. “Import a shared conversation” restores a compatible TD Desk HTML snapshot as a separate local chat, including supported drawings.
+89. “Export plotted numbers as CSV” saves chart data for reuse.
+90. “Share a self-grading offline quiz” exports an HTML quiz a friend can open without TD Desk.
+
+Offline and recovery
+91. “Rehearse a fully offline study session” blocks external connections made through TD Desk’s service while it checks local reading, drawing, search, vision and chat.
+92. “See disk use and reclaim a cache” accounts for hard-linked files, including bytes another copy still needs.
+93. Prepare Offline USB.command makes a transferable setup pack from the installed app and verified model files. Choose core models or all installed packs.
+94. “Encrypt a project backup” bundles its chats, notes and original files. Use “Verify or restore an encrypted project” to rehearse a recovery or restore a separate project.
+95. Repair Model.command checks model chunks individually. Use the included data for chat and search weights or the manifest from an offline pack for other models.
+96. “Diagnose lag without sharing chat content” compares time spent retrieving, starting and finishing a reply. It can save a report containing timing measurements.
+97. Open Basic Chat.command starts a plain local text chat if the full interface or an optional feature has trouble.
+98. Choose “Continue an interrupted reply” to pick up after the last complete sentence.
+99. “Read graph points and slopes by keyboard” exposes coordinates and segment slopes without relying on a mouse.
+100. “Set a daily optional download budget” caps optional model transfers metered by TD Desk on this Mac. First-time required setup and unrelated apps are outside the cap.
+
+
+Moon draws common objects from an offline collection. For original scenes, Auto can use the optional image model. Select Local image to request it directly. Run Download Image Model.command once and reopen TD Desk. The 5.21 GB pack runs locally on macOS 26 or later.
+
+World Development Indicators
+Compare annual GDP, GDP per capita in current US or international dollars, ILO modeled unemployment and current account balances. Try “Compare GDP per capita in Vietnam and South Korea in 2008 and 2024.” Tables preserve the observation year and the edition this Mac actually held by a requested cutoff. Wi-Fi updates check daily.
+
+Government officeholders
+Ask “Who is the president of Brazil?” or “Thủ tướng Việt Nam hiện nay là ai?” TD Desk cites the dated UN Protocol register or a current national or EU listing. For the EU, choose the Commission, Council or Parliament. Country entries reflect the published diplomatic register. The answer includes the last available date when offline.
+
+For retail pricing, try “An item costs $80 and sells for $100. What are its gross margin and markup?” The answer shows both percentages and links to the source.
