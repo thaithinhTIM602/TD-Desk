@@ -1,0 +1,6 @@
+Planetary surface maps by Solar System Scope (INOVE).
+Source: https://www.solarsystemscope.com/textures/
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Earth day, cloud and night maps, Moon and Sun maps were resized and converted to WebP. Clouds were composited with the day map. The scene adds animated lighting, perspective and a generated star field. Orbits and apparent sizes are illustrative.
+
+Instrument Serif and DM Sans are included locally under the SIL Open Font License 1.1. See InstrumentSerif-OFL.txt and DMSans-OFL.txt.

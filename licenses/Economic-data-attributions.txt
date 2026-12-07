@@ -1,0 +1,41 @@
+Sources for the bundled economic observations and study notes
+
+The offline snapshot records observations collected on December 4, 2026 UTC. Each series in the app identifies its source, observation period and last check. Later downloads are stored on the individual Mac. Calculations, examples, selection of periods and editorial summaries are TD Desk’s.
+
+U.S. statistical series
+Consumer prices and civilian unemployment are from the U.S. Bureau of Labor Statistics. GDP releases are from the U.S. Bureau of Economic Analysis. Daily par yield curves are from the U.S. Department of the Treasury. The effective federal funds rate and its reported target range are from the Federal Reserve Bank of New York.
+https://www.bls.gov/data/
+https://www.bea.gov/news/current-releases
+https://home.treasury.gov/resource-center/data-chart-center/interest-rates/
+https://www.newyorkfed.org/markets/reference-rates
+
+ECB euro foreign exchange reference rates
+Source: ECB statistics. Original reference rates are quoted in units of currency per euro. Conversions and illustrative cross rates displayed in TD Desk are TD Desk calculations.
+https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+https://www.ecb.europa.eu/stats/ecb_statistics/governance_and_quality_framework/html/usage_policy.en.html
+
+United Kingdom consumer prices
+Source: Office for National Statistics. Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright 2026.
+https://www.ons.gov.uk/economy/inflationandpriceindices
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+Harmonised Index of Consumer Prices
+Source: Eurostat, Harmonised Indices of Consumer Prices, monthly data. © European Union, 2026. TD Desk selects territories, displays annual rates from the source and interprets the publisher’s observation flags. A calculated comparison or explanation is the app’s.
+https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en
+https://ec.europa.eu/eurostat/help/copyright-notice
+
+Central bank policy rates
+Source: Bank for International Settlements (BIS), Central bank policy rates. The monthly series use information from national central banks and are attributed to BIS in the app. Individual instruments and source methodology can be checked on each series page.
+https://data.bis.org/topics/CBPOL
+https://data.bis.org/help/legal
+
+World Development Indicators
+Source: World Bank, World Development Indicators, and the statistical providers listed in each indicator’s metadata. Series used are NY.GDP.MKTP.KD.ZG, FP.CPI.TOTL.ZG, NE.TRD.GNFS.ZS, NY.GDP.PCAP.CD, NY.GDP.PCAP.PP.CD, NY.GDP.MKTP.CD, SL.UEM.TOTL.ZS and BN.CAB.XOKA.GD.ZS. The unemployment series uses ILO modeled estimates. Observations are shown for countries and regional aggregates. TD Desk formats and selects figures and labels its own examples.
+https://databank.worldbank.org/source/world-development-indicators
+https://www.worldbank.org/ext/en/legal/terms-conditions/datasets
+https://creativecommons.org/licenses/by/4.0/
+
+For the policy evaluation study note: Paul J. Gertler, Sebastian Martinez, Patrick Premand, Laura B. Rawlings and Christel M. J. Vermeersch. Impact Evaluation in Practice, second edition. Washington, DC: Inter-American Development Bank and World Bank, 2016. DOI 10.1596/978-1-4648-0779-4. CC BY 3.0 IGO.
+https://creativecommons.org/licenses/by/3.0/igo/
+
+Other readings identify their authors or institutions and link to their original publications. TD Desk wrote the summaries and classroom examples.
