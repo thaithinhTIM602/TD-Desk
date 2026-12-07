@@ -1,0 +1,8 @@
+[
+  {
+    "name": "Qwen3.8-27B-UD-Q4_K_S.gguf",
+    "size": 15358213024,
+    "sha256": "75bc9c8adba2842e72f0ab5201aaa07133c5010b566305c09187fcbdcd364017",
+    "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_S.gguf"
+  }
+]

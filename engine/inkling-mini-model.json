@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Inkling-2-Mini-IQ3_XXS.gguf",
+    "size": 11747211584,
+    "sha256": "32fcaba1b08f3d23c646d4c628441125adfe5953a99c70572214d98ae3fef8f7",
+    "url": "https://huggingface.co/InterpreticAI/Inkling-2-Mini-IQ3_XXS-GGUF/resolve/279557cfb1b0a07b5fd7cdcbf06a5a797e666720/Inkling-2-Mini-IQ3_XXS.gguf"
+  },
+  {
+    "name": "mmproj-Inkling-2-Mini-F16.gguf",
+    "size": 639348448,
+    "sha256": "fbea71f547d9982bd5f989ab94245f9c14b6a116672c09967c53ba496db5bf88",
+    "url": "https://huggingface.co/InterpreticAI/Inkling-2-Mini-IQ3_XXS-GGUF/resolve/279557cfb1b0a07b5fd7cdcbf06a5a797e666720/mmproj-Inkling-2-Mini-F16.gguf"
+  }
+]
